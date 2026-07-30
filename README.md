@@ -12,7 +12,11 @@ Lora -> 2.4GHz, 5GHz Wi-Fi and 802.15.4 gateway with oled display
 
 ## Top preview
 
+<img width="1165" height="909" alt="image" src="https://github.com/user-attachments/assets/f9e8d613-0003-418a-9dd1-ce932e88a5c7" />
+
 ## Preview 3d render
+
+<img width="985" height="874" alt="image" src="https://github.com/user-attachments/assets/53ebc46d-2c6f-42ac-875d-2b3774b1c9a9" />
 
 ## Pictures
 
