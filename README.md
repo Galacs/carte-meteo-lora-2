@@ -1,4 +1,20 @@
-# Carte meteo lora 2
+# Carte Meteo Lora 2
+
+Lora -> 2.4GHz, 5GHz Wi-Fi and 802.15.4 gateway with oled display
+
+## IC List
+
+- ESP32-C5HF4 (MCU)
+- LDL212 (+3V3 LDO)
+- SX1262TR8 (SX1262 LoRa module)
+- HS96L03W2C03 (OLED display)
+- WS2812B (Addressable RGB LED)
+
+## Top preview
+
+## Preview 3d render
+
+## Pictures
 
 ## Pin definitions
 
