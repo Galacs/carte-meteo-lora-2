@@ -1,5 +1,7 @@
 # Carte Meteo Lora 2
 
+*2026-05-25 - 2026-05-30*
+
 Lora -> 2.4GHz, 5GHz Wi-Fi and 802.15.4 gateway with oled display
 
 ## IC List
@@ -9,6 +11,11 @@ Lora -> 2.4GHz, 5GHz Wi-Fi and 802.15.4 gateway with oled display
 - SX1262TR8 (SX1262 LoRa module)
 - HS96L03W2C03 (OLED display)
 - WS2812B (Addressable RGB LED)
+
+## Related repositories
+
+- [Galacs/weather-server-stack](https://github.com/Galacs/weather-server-stack) (weather server)
+- [Galacs/weather-client-arduino](https://github.com/Galacs/weather-client-arduino) (weather station firmware)
 
 ## Top preview
 
